@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🌟 Flip & Match!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <header>
+    <div class="title-wrap">
+      <span class="bounce-emoji">🎮</span>
+      <h1>Flip & Match!</h1>
+      <span class="bounce-emoji">⭐</span>
+    </div>
+    <div class="hud">
+      <div class="hud-box">
+        <span class="hud-label">⏱ Time</span>
+        <span class="hud-value" id="timer">0s</span>
+      </div>
+      <div class="hud-box">
+        <span class="hud-label">🔄 Moves</span>
+        <span class="hud-value" id="moves">0</span>
+      </div>
+      <div class="hud-box">
+        <span class="hud-label">🌟 Matches</span>
+        <span class="hud-value" id="matches">0/8</span>
+      </div>
+    </div>
+    <button class="btn-restart" id="restartBtn">🔃 Restart</button>
+  </header>
+
+  <main>
+    <div class="board" id="board"></div>
+  </main>
+
+  <!-- Win Modal -->
+  <div class="modal-overlay" id="winModal">
+    <div class="modal">
+      <div class="modal-emoji">🎉</div>
+      <h2>You Win!</h2>
+      <p>Amazing job, superstar! 🌟</p>
+      <div class="modal-stats">
+        <div class="stat"><span>⏱</span><strong id="finalTime">--</strong></div>
+        <div class="stat"><span>🔄</span><strong id="finalMoves">--</strong></div>
+        <div class="stat"><span>🏆</span><strong id="finalRating">--</strong></div>
+      </div>
+      <button class="btn-restart modal-btn" id="playAgainBtn">🎮 Play Again!</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
